@@ -31,11 +31,11 @@ make  # <5>
 sudo make install  # <6>
 epple2  # <7>
 ---------------------------------------------------
-<1> Install dependencies: gcc, make, SDL2, xa65
+<1> Install dependencies: gcc, make, SDL2, xa65. These packages are current as of Ubuntu 15.10.
 <2> Retrieve the latest Epple ][ source distribution
 <3> Use this directory for a VPATH-style build
 <4> Run one-time configuration script for your system. Use +--help+ for more information.
-<5> Compile and link. Program will be +src/epple2+
+<5> Compile and link. Program will be +src/epple2+. It will still build despite the compile warnings.
 <6> Install into standard system directories
 <7> Run it!
 
